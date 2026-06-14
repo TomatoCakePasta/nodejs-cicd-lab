@@ -1,1 +1,1 @@
-# nodejs-cicd-lab
+# js-cicd-lab
