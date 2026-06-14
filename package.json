@@ -1,16 +1,10 @@
 {
-  "name": "nodejs-cicd-lab",
+  "name": "js-cicd-lab",
   "version": "1.0.0",
-  "description": "",
   "main": "bank.js",
-  "directories": {
-    "test": "test"
-  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
   "license": "ISC",
   "type": "module"
 }
